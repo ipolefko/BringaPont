@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BringaPont – Próbakör</title>
+    <link rel="stylesheet" href="./bringa.css">
+</head>
+<body>
+    <header>
+        <a href="./index.html"><img src="./logo.png" alt="BringaPont" title="BringaPont" id="logo"></a>
+        <nav>
+            <a href="./bejelentkezes.html" class="gomb">Bejelentkezés</a>
+            <a href="./foglalas.html" class="gomb">Próbakör</a>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="urlapdoboz">
+        <h1>Próbakör foglalása</h1>
+            <form action="#" method="post">
+                <label for="name">Teljes név:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">E-mail cím:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Telefonszám:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="date">Dátum:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Időpont (9:00–17:00):</label>
+                <input type="time" id="time" name="time" min="09:00" max="17:00" step="1800" required>
+
+                <label for="participants">Résztvevők száma (1–4):</label>
+                <input type="number" id="participants" name="participants" min="1" max="4"  value="1" required>
+
+                <fieldset class="valaszto" id="bike" name="bike" required>
+                    <legend>Milyen kerékpárt próbálnál ki?</legend>
+                    <input type="radio" id="tipus-varosi" name="tipus" value="varosi" >
+                    <label for="city">Városi</label>
+                    <input type="radio" id="tipus-hegyi" name="tipus" value="hegyi" >
+                    <label for="mountain">Hegyi</label>
+                    <input type="radio" id="tipus-orszaguti" name="tipus" value="orszaguti" >
+                    <label for="road">Országúti</label>
+                </fieldset>
+                
+                <label for="size">Vázméret:</label>
+                <select id="size" name="size">
+                    <option value="">Válassz...</option>
+                    <option value="s">S</option>
+                    <option value="m">M</option>
+                    <option value="l">L</option>
+                    <option value="xl">XL</option>
+                </select>
+                <label for="terms"></label>
+                <input type="checkbox" id="terms" name="terms" class="jelo" required>
+                <p>Elfogadom az adatkezelési tájékoztatót</p>
+                <button type="submit" class="gomb">Időpontot foglalok</button>
+            </form>
+            <p>Már klubtag vagy? <a href="./bejelentkezes.html">Jelentkezz be!</a></p>
+        </div>
+        
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 BringaPont. Minden jog fenntartva.</p>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,259 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  line-height: 1.5;
+  background-color: #F1F5F4;
+  color: #1E293B;
+}
+
+header{
+  padding: 10px 40px;
+  gap: 10px;
+  background-color:#0F3D3E;
+  display: flex;                  /* rugalmas doboz */
+  justify-content: space-between; /* szélekre igazítás */
+  align-items: center;            /* függőlegesen középre */
+  flex-wrap: wrap;                /* sor törhető */
+  position: sticky;               /* görgetéskor tapadás */
+  top: 0;                         /* tapadás az ablak tetején */
+  z-index: 10;                    /* megjelenés a többi felett (10. réteg) */
+  }
+
+#logo{
+  width: 240px;
+  display: block;
+}
+
+nav{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+main{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h2{
+  text-align: left;
+  padding-bottom: 6px;
+  border-bottom: 4px solid #4ADE80;
+}
+
+.gomb{
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  background-color: #15803D;
+}
+.gomb:hover{
+  background-color: #14532D;
+}
+
+.kiemelt{
+  padding: 90px 40px;
+  border-radius: 12px;
+  color: white;
+  text-align: left;
+  background: url(./hatter.jpg) no-repeat center;
+  background-size: cover;
+}
+
+.kiemelt p {
+  max-width: 480px;
+}
+
+.kiemelt h1{
+  font-size: 2.4em;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+.kartya{
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.kartya:hover {
+  transform: translateY(-8px); /* fölfelé mozgatás*/
+}
+
+.ar{
+  font-size: 120%;
+  font-weight: bold;
+  display: inline-block;  /* soron belüli blokk */
+  padding: 4px 16px;
+  border-radius: 20px;
+  background: #0F3D3E;
+  color: #fff;
+}
+
+.elonyok{
+  max-width: 480px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* két egyenlő oszlop */
+  gap: 12px;
+  max-width: none;                /* teljes szélesség */
+  padding: 0;
+  list-style-position: inside;    /* sorszámok a dobozokon belül */
+}
+
+.elonyok li {
+  padding: 14px;
+  background: #fff;
+  border-bottom: 3px solid #4ADE80;
+}
+
+.urlapdoboz{
+  margin-top: 30px;
+  margin-bottom: 30px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  max-width: 450px;
+  margin: 0 auto; /* vízszintesen középre */
+}
+
+.urlapdoboz input, .urlapdoboz select {
+  width: 100%;            /* a rendelkezésre álló szélesség kitöltése*/
+  box-sizing: border-box; /* a padding és a szegély is beleszámít a szélességbe */
+}
+
+.urlapdoboz h1{
+  text-align: center;
+  font-size: 1.5em;
+}
+
+label{
+  display: block;
+  margin-top: 12px;
+}
+
+input, select{
+  padding: 8px;
+  border: 1px solid #9CA3AF;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input:focus, select:focus {
+  outline: 3px solid #4ADE80;
+}
+
+.jelolo{
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.jelolo label{
+  margin-top: 0;
+}
+
+.jelolo input{
+  width: auto;
+  margin-top: 6px;
+}
+
+.urlapdoboz .gomb{
+  width: 100%;
+  margin-top: 15px;
+}
+
+.valaszto {
+  margin-top: 12px;
+  border: 1px solid #9CA3AF;
+  border-radius: 6px;
+}
+
+.valaszto input{
+  width: auto;
+}
+
+.valaszto label{
+  display: inline;
+  margin-right: 12px;
+}
+
+footer{
+  padding: 15px;
+  color: white;
+  text-align: center;
+  font-size: 85%;
+  background-color: #0F3D3E;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+.kinalat{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.arlista {
+  width: 100%;
+  background: #fff;
+  border-collapse: collapse; /* összevont cellaszegélyek */
+}
+
+.arlista th {
+  background: #0F3D3E;
+  color: #fff;
+}
+
+.arlista th, .arlista td {
+  padding: 10px;
+  border-bottom: 1px solid #CBD5E1;
+  text-align: left;
+}
+
+.arlista tbody tr:nth-child(even) {
+  background: #E2E8F0;
+}
+
+@media (max-width: 700px) {
+  header {
+    position: static;
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .kiemelt h1 {
+    font-size: 1.7em;
+  }
+
+  .arlista {
+    font-size: 85%;
+  }
+
+  .elonyok {
+    grid-template-columns: 1fr;
+  }
+
+  .kiemelt {
+    padding: 40px 20px;
+  }
+}
